@@ -1,0 +1,312 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Bài 1: Chào hỏi",
+      "description": "Học cách chào hỏi cơ bản",
+      "hsk_level": 1
+    },
+    {
+      "id": 2,
+      "title": "Bài 2: Giới thiệu",
+      "description": "Giới thiệu bản thân",
+      "hsk_level": 1
+    },
+    {
+      "id": 3,
+      "title": "Bài 3: Gia đình",
+      "description": "Từ vựng về gia đình",
+      "hsk_level": 1
+    },
+    {
+      "id": 4,
+      "title": "Bài 4: Số đếm",
+      "description": "Học các con số",
+      "hsk_level": 1
+    },
+    {
+      "id": 5,
+      "title": "Bài 5: Thực phẩm",
+      "description": "Từ vựng về thực phẩm",
+      "hsk_level": 1
+    },
+    {
+      "id": 6,
+      "title": "Bài 6: Thời gian",
+      "description": "Từ vựng về thời gian",
+      "hsk_level": 1
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "chinese": "你好",
+      "pinyin": "nǐ hǎo",
+      "vietnamese": "Xin chào",
+      "english": "Hello",
+      "hsk_level": 1,
+      "category": "Greeting"
+    },
+    {
+      "id": 2,
+      "chinese": "我",
+      "pinyin": "wǒ",
+      "vietnamese": "Tôi",
+      "english": "I/Me",
+      "hsk_level": 1,
+      "category": "Pronoun"
+    },
+    {
+      "id": 3,
+      "chinese": "是",
+      "pinyin": "shì",
+      "vietnamese": "Là",
+      "english": "To be",
+      "hsk_level": 1,
+      "category": "Verb"
+    },
+    {
+      "id": 4,
+      "chinese": "学生",
+      "pinyin": "xuésheng",
+      "vietnamese": "Học sinh",
+      "english": "Student",
+      "hsk_level": 1,
+      "category": "Noun"
+    },
+    {
+      "id": 5,
+      "chinese": "老师",
+      "pinyin": "lǎoshī",
+      "vietnamese": "Giáo viên",
+      "english": "Teacher",
+      "hsk_level": 1,
+      "category": "Noun"
+    },
+    {
+      "id": 6,
+      "chinese": "名字",
+      "pinyin": "míngzi",
+      "vietnamese": "Tên",
+      "english": "Name",
+      "hsk_level": 1,
+      "category": "Noun"
+    },
+    {
+      "id": 7,
+      "chinese": "叫",
+      "pinyin": "jiào",
+      "vietnamese": "Gọi là",
+      "english": "To call",
+      "hsk_level": 1,
+      "category": "Verb"
+    },
+    {
+      "id": 8,
+      "chinese": "中国",
+      "pinyin": "Zhōngguó",
+      "vietnamese": "Trung Quốc",
+      "english": "China",
+      "hsk_level": 1,
+      "category": "Noun"
+    },
+    {
+      "id": 9,
+      "chinese": "越南",
+      "pinyin": "Yuènán",
+      "vietnamese": "Việt Nam",
+      "english": "Vietnam",
+      "hsk_level": 1,
+      "category": "Noun"
+    },
+    {
+      "id": 10,
+      "chinese": "哪",
+      "pinyin": "nǎ",
+      "vietnamese": "Nào",
+      "english": "Which",
+      "hsk_level": 1,
+      "category": "Question"
+    },
+    {
+      "id": 11,
+      "chinese": "爸爸",
+      "pinyin": "bàba",
+      "vietnamese": "Bố",
+      "english": "Father",
+      "hsk_level": 1,
+      "category": "Family"
+    },
+    {
+      "id": 12,
+      "chinese": "妈妈",
+      "pinyin": "māma",
+      "vietnamese": "Mẹ",
+      "english": "Mother",
+      "hsk_level": 1,
+      "category": "Family"
+    },
+    {
+      "id": 13,
+      "chinese": "哥哥",
+      "pinyin": "gēge",
+      "vietnamese": "Anh trai",
+      "english": "Older brother",
+      "hsk_level": 1,
+      "category": "Family"
+    },
+    {
+      "id": 14,
+      "chinese": "妹妹",
+      "pinyin": "mèimei",
+      "vietnamese": "Em gái",
+      "english": "Younger sister",
+      "hsk_level": 1,
+      "category": "Family"
+    },
+    {
+      "id": 15,
+      "chinese": "家",
+      "pinyin": "jiā",
+      "vietnamese": "Nhà",
+      "english": "Home/Family",
+      "hsk_level": 1,
+      "category": "Noun"
+    },
+    {
+      "id": 16,
+      "chinese": "一",
+      "pinyin": "yī",
+      "vietnamese": "Một",
+      "english": "One",
+      "hsk_level": 1,
+      "category": "Number"
+    },
+    {
+      "id": 17,
+      "chinese": "二",
+      "pinyin": "èr",
+      "vietnamese": "Hai",
+      "english": "Two",
+      "hsk_level": 1,
+      "category": "Number"
+    },
+    {
+      "id": 18,
+      "chinese": "三",
+      "pinyin": "sān",
+      "vietnamese": "Ba",
+      "english": "Three",
+      "hsk_level": 1,
+      "category": "Number"
+    },
+    {
+      "id": 19,
+      "chinese": "四",
+      "pinyin": "sì",
+      "vietnamese": "Bốn",
+      "english": "Four",
+      "hsk_level": 1,
+      "category": "Number"
+    },
+    {
+      "id": 20,
+      "chinese": "五",
+      "pinyin": "wǔ",
+      "vietnamese": "Năm",
+      "english": "Five",
+      "hsk_level": 1,
+      "category": "Number"
+    },
+    {
+      "id": 21,
+      "chinese": "吃",
+      "pinyin": "chī",
+      "vietnamese": "Ăn",
+      "english": "To eat",
+      "hsk_level": 1,
+      "category": "Verb"
+    },
+    {
+      "id": 22,
+      "chinese": "米饭",
+      "pinyin": "mǐfàn",
+      "vietnamese": "Cơm",
+      "english": "Rice",
+      "hsk_level": 1,
+      "category": "Food"
+    },
+    {
+      "id": 23,
+      "chinese": "面条",
+      "pinyin": "miàntiáo",
+      "vietnamese": "Mì",
+      "english": "Noodles",
+      "hsk_level": 1,
+      "category": "Food"
+    },
+    {
+      "id": 24,
+      "chinese": "水",
+      "pinyin": "shuǐ",
+      "vietnamese": "Nước",
+      "english": "Water",
+      "hsk_level": 1,
+      "category": "Drink"
+    },
+    {
+      "id": 25,
+      "chinese": "茶",
+      "pinyin": "chá",
+      "vietnamese": "Trà",
+      "english": "Tea",
+      "hsk_level": 1,
+      "category": "Drink"
+    },
+    {
+      "id": 26,
+      "chinese": "今天",
+      "pinyin": "jīntiān",
+      "vietnamese": "Hôm nay",
+      "english": "Today",
+      "hsk_level": 1,
+      "category": "Time"
+    },
+    {
+      "id": 27,
+      "chinese": "明天",
+      "pinyin": "míngtiān",
+      "vietnamese": "Ngày mai",
+      "english": "Tomorrow",
+      "hsk_level": 1,
+      "category": "Time"
+    },
+    {
+      "id": 28,
+      "chinese": "昨天",
+      "pinyin": "zuótiān",
+      "vietnamese": "Hôm qua",
+      "english": "Yesterday",
+      "hsk_level": 1,
+      "category": "Time"
+    },
+    {
+      "id": 29,
+      "chinese": "点",
+      "pinyin": "diǎn",
+      "vietnamese": "Giờ",
+      "english": "O'clock",
+      "hsk_level": 1,
+      "category": "Time"
+    },
+    {
+      "id": 30,
+      "chinese": "分钟",
+      "pinyin": "fēnzhōng",
+      "vietnamese": "Phút",
+      "english": "Minute",
+      "hsk_level": 1,
+      "category": "Time"
+    }
+  ]
+}
